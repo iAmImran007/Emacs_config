@@ -1,0 +1,18 @@
+auto-save-list/
+eln-cache/
+elpa/
+eshell/
+url/
+
+*~
+#*#
+.#*
+*.eln
+tramp
+session.*
+recentf
+places
+# OS files
+Thumbs.db
+.DS_Store
+
